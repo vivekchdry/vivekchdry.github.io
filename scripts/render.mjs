@@ -185,12 +185,12 @@ const sections = {
   quests: (s, i) => `${secHead(s, i)}
       <div class="quests">
         ${s.items.map((q) => `<article class="quest hud reveal" data-tilt>
-          ${when(q.tag, (x) => `<p class="tag">${x}</p>`)}
+          ${when(q.tag, (x) => `<p class="tag">${x}${when(q.badge, (b) => ` <span class="badge">${b}</span>`)}</p>`)}
           <h3>${q.title}</h3>
           ${when(q.text, (x) => `<p>${x}</p>`)}
           ${ticks(q.ticks)}
           ${when(q.stack, (x) => `<p class="stack">${x}</p>`)}
-          ${link(q.link)}
+          ${link(q.link)}${when(q.soon, (x) => `<span class="soon">${x}</span>`)}
         </article>`).join("\n        ")}
       </div>`,
 

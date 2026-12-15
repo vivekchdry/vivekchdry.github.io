@@ -244,6 +244,10 @@
     transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s var(--ease);
     h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-block: .4rem .7rem; } > p { color: var(--muted); }
     .stack { margin-top: 1.2rem; font: .78rem var(--mono); color: var(--cyan); }
+    .soon { display: inline-block; margin-top: 1rem; padding: .35rem .65rem; border: 1px dashed color-mix(in oklch, var(--muted) 60%, transparent); border-radius: 3px;
+      font: .72rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+    .badge { display: inline-block; margin-left: .4rem; padding: .1rem .45rem; border-radius: 3px; vertical-align: middle;
+      font-size: .66rem; color: var(--bg); background: var(--amber, #ffb020); letter-spacing: .1em; }
     &::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
       background: radial-gradient(420px circle at var(--x, 50%) var(--y, 50%), color-mix(in oklch, var(--pink) 18%, transparent), transparent 60%); }
     &:hover::before { opacity: 1; } }
