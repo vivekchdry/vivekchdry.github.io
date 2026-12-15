@@ -45,7 +45,7 @@
       "localization engineer.",
       "agentic AI engineer."
     ],
-    "lede": "A game developer and a gamer first. For eight years I've built gameplay, UI and whole games in Unity, from a <strong>1,400-level cooking game</strong> to <strong>real-time multiplayer launchers</strong>. Most recently I helped build <strong>Origins TCG</strong>, whose Kickstarter raised <strong>$1.16M</strong>, and shipped it on Steam in <strong>25 languages</strong>. I work AI-native: I direct agents, review their work and prove it in the build.",
+    "lede": "A game engineer, and a gamer first. For eight years I've built gameplay, UI and complete games in Unity, from a <strong>1,400-level cooking game</strong> to <strong>real-time multiplayer platforms</strong>. Most recently I helped deliver <strong>Origins TCG</strong>, backed by a <strong>$1.16M</strong> Kickstarter, and launched it on Steam in <strong>25 languages</strong>. I work AI-native: I direct agents, review their output critically and validate every change in the build.",
     "ctas": [
       {
         "label": "See Origins TCG",
@@ -159,7 +159,7 @@
           "cover": "https://i.ytimg.com/vi/7EFg0DN9MnI/maxresdefault.jpg",
           "tag": "Gameplay trailer",
           "title": "See the game I helped ship on Steam",
-          "text": "The official trailer from the Origins TCG channel. Click to play it here."
+          "text": "The official trailer from the Origins TCG channel. Press play to watch it here."
         },
         {
           "type": "gallery",
@@ -195,12 +195,12 @@
           "rows": 2,
           "tag": "Localization",
           "title": "From 1 to <span class=\"grad\">25 languages</span>",
-          "text": "The game was English-only. I shipped it in 25 languages, with about 2,500 strings each across 10 string tables. <strong>Chinese and Japanese took 3 working days; Korean took 1.</strong>",
+          "text": "The game was English-only. I scaled it to 25 languages, about 2,500 strings each across 10 string tables. <strong>Chinese and Japanese took 3 working days; Korean took one.</strong>",
           "ticks": [
-            "Made data-driven card ability text translatable across 3 repositories",
-            "Baked Chinese, Japanese, Korean, Thai, Cyrillic and Vietnamese glyphs into font atlases with per-language fallbacks",
-            "Cut one font atlas from <strong>32 MB to 8 MB</strong> to reduce out-of-memory crashes on low-RAM Android phones",
-            "Live language switching, and starting in the player's Steam or device language"
+            "Re-engineered data-driven card ability text for translation across 3 repositories",
+            "Engineered font atlases for Chinese, Japanese, Korean, Thai, Cyrillic and Vietnamese, with per-language fallbacks",
+            "Reduced one font atlas from <strong>32 MB to 8 MB</strong>, curbing out-of-memory crashes on low-RAM Android devices",
+            "Live language switching, with the game opening in the player's Steam or device language"
           ],
           "chipsLabel": "Shipped languages",
           "chips": [
@@ -236,21 +236,21 @@
           "type": "text",
           "tag": "Purchases",
           "title": "Three stores, one grant",
-          "text": "Steam microtransactions through a C# microservice, Unity IAP on iOS (written from scratch) and Android, and server-side Apple/Google receipt validation.",
+          "text": "Steam microtransactions through a server-side C# microservice, Unity IAP on iOS (written from scratch) and Android, and Apple/Google receipt validation on the server.",
           "mono": "replayed order → \"Replayed\", never granted twice"
         },
         {
           "type": "text",
           "tag": "CI",
           "title": "Loc Guard",
-          "text": "A GitHub Actions check I wrote. It blocks pull requests with missing keys, hard-coded text or untranslated English. Any translation debt becomes a Jira ticket, assigned to whoever merged it."
+          "text": "A GitHub Actions quality gate I authored. It blocks pull requests with missing keys, hard-coded text or untranslated English, and turns any translation debt into a Jira ticket assigned to whoever merged it."
         },
         {
           "type": "gallery",
           "span": 2,
           "tag": "Tools",
           "title": "Steam Build Tool",
-          "text": "A Unity editor tool that turned manual SteamPipe uploads into one click. It picks up the macOS and Windows builds from Unity Cloud Build and uploads them to Steam, with per-build descriptions, logs, a run history and safe credential handling.",
+          "text": "A Unity editor tool that reduced manual SteamPipe uploads to a single click. It collects the macOS and Windows builds from Unity Cloud Build and publishes them to Steam, with per-build descriptions, logs, a run history and secure credential handling. The whole team used it on every release.",
           "images": [
             {
               "src": "assets/origins/steamtool-upload.jpg",
@@ -282,13 +282,13 @@
           "type": "text",
           "tag": "SDKs &amp; platform",
           "title": "The layer under the game",
-          "text": "Firebase across 5 environments, Singular, haptics, and push notifications (15+ types from one template). Fixed the Kotlin/Gradle conflict that broke Android builds."
+          "text": "Firebase across 5 environments, Singular attribution, haptics and push notifications (15+ types from one template). Resolved the Kotlin/Gradle conflict that was breaking Android builds."
         },
         {
           "type": "text",
           "tag": "Tools · built by hand",
           "title": "Firebase Environment Switcher",
-          "text": "A Unity editor tool I wrote myself, without AI. One click moves the game between its 5 Firebase environments from a JSON config, sets the matching compile flags and adds menu shortcuts."
+          "text": "A Unity editor tool I wrote entirely by hand, without AI. One click switches the game between its 5 Firebase environments from a JSON config, applies the matching compile flags and adds menu shortcuts."
         },
         {
           "type": "quotes",
@@ -351,7 +351,7 @@
       "nav": "Games",
       "kicker": "play it · watch it",
       "title": "Games I've built",
-      "sub": "I built every game here, gameplay and UI included. Links are live, and the video cards play right here.",
+      "sub": "I built every game here, gameplay and UI included. The links are live, and the video cards play in place.",
       "games": [
         {
           "title": "Shoot 'em up Redefined",
@@ -398,7 +398,7 @@
         {
           "title": "Taubola",
           "meta": "StudioKrew · 2021 · Socket.IO",
-          "text": "Real-time multiplayer bingo, built from scratch with the observer pattern.",
+          "text": "Real-time multiplayer bingo, architected from scratch around the observer pattern.",
           "media": {
             "type": "image",
             "src": "assets/games/taubola.jpg",
@@ -520,7 +520,7 @@
       "nav": "Side quests",
       "kicker": "side quests · built with AI agents",
       "title": "What I build when nobody asks",
-      "sub": "Personal projects where I set the goal, wrote the spec and milestones, directed Claude Code agents, and tested every step. This website is one of them, and it's open source.",
+      "sub": "Personal projects where I set the goal, wrote the spec and milestones, directed Claude Code agents and validated every step. This website is one of them, and it's open source.",
       "items": [
         {
           "tag": "Open source · 2026 · this website",
@@ -567,7 +567,7 @@
       "nav": "AI workflow",
       "kicker": "how I work",
       "title": "Agentic coding, human-verified",
-      "sub": "I was the first to bring AI into the Origins team's workflow: from ChatGPT with manual code checks, to Claude chat, to Claude Code with agentic coding and automated tests. Agents write much of the first draft; I own everything around it: the requirements, the plan, the rules, the testing and the merge. I treat a client's game as my own, so its setbacks are mine and its success is mine. This is the loop:",
+      "sub": "I was the first to bring AI into the Origins team's workflow: from ChatGPT with manual code checks, to Claude chat, to Claude Code with agentic coding and automated tests. Agents write much of the first draft; I own everything around it: the requirements, the plan, the rules, the testing and the merge. I treat a client's game as my own: its setbacks are mine, and so is its success. This is the loop:",
       "steps": [
         {
           "title": "Ticket",
@@ -606,13 +606,13 @@
           "ticks": [
             "Claude Code skills: <code>localize</code> and <code>localize-card</code>",
             "The localization rules agents follow",
-            "CodeRabbit set up to review Unity prefabs and scenes"
+            "CodeRabbit configured to review Unity prefabs and scenes"
           ]
         },
         {
           "title": "What I designed or helped shape",
           "ticks": [
-            "A build skill that starts and tracks the 4 Steam builds in Unity Build Automation",
+            "A build skill that triggers and tracks all 4 Steam builds in Unity Build Automation",
             "Helped shape the team's \"rough idea → ticket → pull request\" workflow",
             "Loc Guard CI with automatic Jira tickets"
           ]
