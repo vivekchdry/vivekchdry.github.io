@@ -271,7 +271,7 @@ export async function start({ canvas, stage, hero }) {
     if (drag && drag.moved < 6) {
       flipped = !flipped; burst();
       gsap.to(flip.rotation, { y: flipped ? Math.PI : 0, duration: 1, ease: "back.out(1.6)" });
-      gsap.fromTo(flip.position, { z: 0 }, { z: .5, duration: .35, ease: "power2.out", yoyo: true, repeat: 1 });
+      gsap.fromTo(flip.position, { z: 0 }, { z: .22, duration: .35, ease: "power2.out", yoyo: true, repeat: 1 });
     }
     drag = null;
   });
