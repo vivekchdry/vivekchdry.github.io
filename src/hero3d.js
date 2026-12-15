@@ -159,9 +159,50 @@ export async function start({ canvas, stage, hero }) {
   const frontMat = mkMat(front), backMat = mkMat(back);
   const card = new THREE.Group();
   const flip = new THREE.Group(); card.add(flip);
+  // a real card has thickness: an extruded rounded edge with a neon gradient, faces on either side
+  const DEPTH = 0.05, EW = CARD_W * 628 / 640, EH = CARD_H * 884 / 896, ER = CARD_W * 34 / 640;
+  const shape = new THREE.Shape();
+  shape.moveTo(-EW / 2 + ER, -EH / 2); shape.lineTo(EW / 2 - ER, -EH / 2); shape.quadraticCurveTo(EW / 2, -EH / 2, EW / 2, -EH / 2 + ER);
+  shape.lineTo(EW / 2, EH / 2 - ER); shape.quadraticCurveTo(EW / 2, EH / 2, EW / 2 - ER, EH / 2);
+  shape.lineTo(-EW / 2 + ER, EH / 2); shape.quadraticCurveTo(-EW / 2, EH / 2, -EW / 2, EH / 2 - ER);
+  shape.lineTo(-EW / 2, -EH / 2 + ER); shape.quadraticCurveTo(-EW / 2, -EH / 2, -EW / 2 + ER, -EH / 2);
+  const edgeGeo = new THREE.ExtrudeGeometry(shape, { depth: DEPTH, bevelEnabled: false, curveSegments: 10 });
+  edgeGeo.translate(0, 0, -DEPTH / 2);
+  const edgeMat = new THREE.ShaderMaterial({ transparent: true,
+    uniforms: { uA: { value: cyan }, uB: { value: pink }, uOpacity: { value: 1 }, uTime: { value: 0 } },
+    vertexShader: `varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`,
+    fragmentShader: `uniform vec3 uA, uB; uniform float uOpacity, uTime; varying vec3 vP;
+      void main(){ float g = clamp(vP.y / ${CARD_H.toFixed(2)} + .5 + sin(uTime * .8 + vP.x * 4.) * .15, 0., 1.);
+        float band = smoothstep(.0, .5, abs(vP.z) / ${DEPTH.toFixed(3)}) * .35;
+        gl_FragColor = vec4(mix(uA, uB, g) * (1.05 - band), uOpacity); }` });
+  const coreMat = new THREE.MeshBasicMaterial({ color: 0x0b0718, transparent: true });
+  flip.add(new THREE.Mesh(edgeGeo, [coreMat, edgeMat]));
   const geo = new THREE.PlaneGeometry(CARD_W, CARD_H);
-  flip.add(new THREE.Mesh(geo, frontMat));
-  const backMesh = new THREE.Mesh(geo, backMat); backMesh.rotation.y = Math.PI; flip.add(backMesh);
+  const frontMesh = new THREE.Mesh(geo, frontMat); frontMesh.position.z = DEPTH / 2 + .002; flip.add(frontMesh);
+  const backMesh = new THREE.Mesh(geo, backMat); backMesh.rotation.y = Math.PI; backMesh.position.z = -DEPTH / 2 - .002; flip.add(backMesh);
+
+  // flip effect: shockwave ring, a spray of sparks, a foil flash and a little pop
+  const shock = new THREE.Mesh(new THREE.RingGeometry(.62, .7, 96), new THREE.MeshBasicMaterial({ color: cyan, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+  card.add(shock);
+  const SN = 90, sPos = new Float32Array(SN * 3), sVel = new Float32Array(SN * 3), sCol = new Float32Array(SN * 3);
+  const sGeo = new THREE.BufferGeometry();
+  sGeo.setAttribute("position", new THREE.BufferAttribute(sPos, 3)); sGeo.setAttribute("color", new THREE.BufferAttribute(sCol, 3));
+  const sMat = new THREE.PointsMaterial({ size: .06, vertexColors: true, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending });
+  const sparks = new THREE.Points(sGeo, sMat); card.add(sparks);
+  const fx = { pop: 0, foil: 0, sparkAge: 9 };
+  function burst() {
+    for (let i = 0; i < SN; i++) {
+      const a = Math.random() * Math.PI * 2, r = .5 + Math.random() * .3;
+      sPos.set([Math.cos(a) * r * .75, Math.sin(a) * r, 0], i * 3);
+      const v = .9 + Math.random() * 1.6; sVel.set([Math.cos(a) * v, Math.sin(a) * v, (Math.random() - .5) * 1.5], i * 3);
+      const c = Math.random() < .6 ? cyan : pink; sCol.set([c.r, c.g, c.b], i * 3);
+    }
+    sGeo.attributes.position.needsUpdate = true; sGeo.attributes.color.needsUpdate = true;
+    fx.sparkAge = 0;
+    gsap.fromTo(shock.scale, { x: .6, y: .6 }, { x: 2.6, y: 2.6, duration: .9, ease: "expo.out" });
+    gsap.fromTo(shock.material, { opacity: .9 }, { opacity: 0, duration: .9, ease: "power2.out" });
+    gsap.fromTo(fx, { pop: 1, foil: 1 }, { pop: 0, foil: 0, duration: 1.1, ease: "power3.out" });
+  }
 
   const glowMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
     uniforms: { uC: { value: violet }, uOpacity: { value: 1 } },
@@ -227,7 +268,11 @@ export async function start({ canvas, stage, hero }) {
     spinVel = dx * .012; spin += dx * .012;
   });
   stage.addEventListener("pointerup", () => {
-    if (drag && drag.moved < 6) { flipped = !flipped; gsap.to(flip.rotation, { y: flipped ? Math.PI : 0, duration: .9, ease: "back.out(1.4)" }); }
+    if (drag && drag.moved < 6) {
+      flipped = !flipped; burst();
+      gsap.to(flip.rotation, { y: flipped ? Math.PI : 0, duration: 1, ease: "back.out(1.6)" });
+      gsap.fromTo(flip.position, { z: 0 }, { z: .5, duration: .35, ease: "power2.out", yoyo: true, repeat: 1 });
+    }
     drag = null;
   });
   stage.style.touchAction = "pan-y";
@@ -248,11 +293,17 @@ export async function start({ canvas, stage, hero }) {
     if (!drag) { spinVel *= .94; spin += spinVel; spin *= .96; }
     card.position.set(basePos.x, basePos.y + Math.sin(t * 1.1) * .06 + p * 1.6, 0);
     card.rotation.set(tilt.y * .28 + p * .9, tilt.x * .45 + spin + Math.sin(t * .5) * .08, Math.sin(t * .7) * .02);
-    card.scale.setScalar(baseScale * (1 - p * .25));
+    card.scale.setScalar(baseScale * (1 - p * .25) * (1 + fx.pop * .06));
+    if (fx.sparkAge < 1.4) {
+      const dt = 1 / 60; fx.sparkAge += dt;
+      for (let i = 0; i < SN * 3; i++) { sPos[i] += sVel[i] * dt; sVel[i] *= .97; }
+      sGeo.attributes.position.needsUpdate = true; sMat.opacity = Math.max(0, 1 - fx.sparkAge / 1.4);
+    }
     ring1.rotation.z = t * .5; ring2.rotation.z = -t * .35;
 
     const op = Math.max(0, 1 - p * 1.3);
-    for (const m of [frontMat, backMat]) { m.uniforms.uTime.value = t; m.uniforms.uTilt.value.set(tilt.x + spin, tilt.y); m.uniforms.uOpacity.value = op; }
+    for (const m of [frontMat, backMat]) { m.uniforms.uTime.value = t; m.uniforms.uTilt.value.set(tilt.x + spin, tilt.y); m.uniforms.uOpacity.value = op; m.uniforms.uFoil.value = .09 + fx.foil * .5; }
+    edgeMat.uniforms.uOpacity.value = op; edgeMat.uniforms.uTime.value = t; coreMat.opacity = op;
     glowMat.uniforms.uOpacity.value = op; ring1.material.opacity = ring2.material.opacity = .7 * op;
     gridMat.uniforms.uTime.value = t; gridMat.uniforms.uOpacity.value = Math.max(0, 1 - p);
     points.rotation.y = t * .015 + tilt.x * .05; points.position.y = p * 2;
