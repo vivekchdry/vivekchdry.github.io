@@ -120,6 +120,12 @@ function tile(t) {
           ${top}${when(t.text, (x) => `<p>${x}</p>`)}
           <div class="shots">${t.images.map((im) => `<button data-img="${esc(im.src)}" aria-label="Open screenshot: ${esc(im.caption || im.alt)}"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" loading="lazy"${im.position ? ` style="object-position:${esc(im.position)}"` : ""}><span>${im.caption || ""}</span></button>`).join("")}</div>
         </article>`;
+    case "quotes":
+      return `<article class="tile hud tile-quotes reveal${span}">
+          ${top}
+          <div class="quotes" style="--cols:${Math.max(1, t.items.filter((q) => !q.big).length)}">${t.items.map((q) => `<blockquote${q.big ? ' class="big"' : ""}><p>“${q.quote}”</p><footer>${q.by}${when(q.link, (l) => `, <a href="${esc(l.href)}"${ext(l.href)}>${l.label}</a>`)}</footer></blockquote>`).join("")}</div>
+          ${when(t.link, (l) => link(l))}
+        </article>`;
     case "quote":
       return `<blockquote class="tile hud tile-quote reveal${span}">
           <p>“${t.quote}”</p>
@@ -130,7 +136,7 @@ function tile(t) {
           ${top}
           ${when(t.text, (x) => `<p>${x}</p>`)}
           ${ticks(t.ticks)}
-          ${when(t.chips, (ch) => `<p class="locales"${t.chipsLabel ? ` aria-label="${esc(t.chipsLabel)}"` : ""}>${ch.map((x) => `<span>${esc(x)}</span>`).join("")}</p>`)}
+          ${when(t.chips, (ch) => `<p class="${t.chipsStyle === "list" ? "lang-list" : "locales"}"${t.chipsLabel ? ` aria-label="${esc(t.chipsLabel)}"` : ""}>${ch.map((x) => `<span>${esc(x)}</span>`).join("")}</p>`)}
           ${when(t.mono, (x) => `<p class="mono">${x}</p>`)}
           ${when(t.link, (l) => link(l))}
         </article>`;
@@ -189,7 +195,7 @@ const sections = {
       </div>`,
 
   pipeline: (s, i) => `${secHead(s, i)}
-      <ol class="pipeline reveal">
+      <ol class="pipeline reveal" style="--n:${s.steps.length}">
         <span class="pipe-line" aria-hidden="true"><span></span></span>
         ${s.steps.map((st, k) => `<li${st.highlight ? ' class="me"' : ""}><span class="step">${String(k + 1).padStart(2, "0")}</span><b>${st.title}</b><small>${st.text || ""}</small></li>`).join("\n        ")}
       </ol>
