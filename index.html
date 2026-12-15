@@ -41,7 +41,10 @@
     <section class="hero">
       <div class="hero-grid">
       <div class="hero-text">
-      <p class="status"><span class="dot"></span>Open to work · available immediately · remote or hybrid</p>
+      <div class="status-row">
+        <p class="status"><span class="dot"></span>Open to work · available immediately</p>
+        <p class="status status-alt">Full-time · contract · freelance · part-time · remote, hybrid or onsite</p>
+      </div>
       <h1>
         <span class="hi">Hi, I'm</span>
         Vivek <span class="grad">Choudhary</span>
@@ -134,15 +137,21 @@
         </article>
 
         <article class="tile reveal" data-tilt>
-          <p class="tag">Tools</p>
-          <h3>Steam Build Tool</h3>
-          <p>A Unity editor tool that turned manual SteamPipe uploads into one click, with per-build descriptions, logs and safe credential handling.</p>
-        </article>
-
-        <article class="tile reveal" data-tilt>
           <p class="tag">CI</p>
           <h3>Loc Guard</h3>
           <p>A GitHub Actions check I wrote. It blocks pull requests with missing keys, hard-coded text or untranslated English, and files a Jira ticket for translation debt.</p>
+        </article>
+
+        <article class="tile tile-shots tile-tool reveal">
+          <p class="tag">Tools</p>
+          <h3>Steam Build Tool</h3>
+          <p>A Unity editor tool that turned manual SteamPipe uploads into one click. It picks up the macOS and Windows builds from Unity Cloud Build and uploads them to Steam, with per-build descriptions, logs, a run history and safe credential handling.</p>
+          <div class="shots">
+            <button data-img="assets/origins/steamtool-upload.jpg" aria-label="Open screenshot: the Download and Upload tab"><img src="assets/origins/steamtool-upload.jpg" alt="Steam Build Tool: Download and Upload tab with auto and manual upload modes" loading="lazy"><span>Download &amp; upload</span></button>
+            <button data-img="assets/origins/steamtool-history.jpg" aria-label="Open screenshot: the upload history"><img src="assets/origins/steamtool-history.jpg" alt="Steam Build Tool: history of completed and cancelled runs" loading="lazy"><span>Run history</span></button>
+            <button data-img="assets/origins/steamtool-accounts.jpg" aria-label="Open screenshot: Cloud Build and Steam settings"><img src="assets/origins/steamtool-accounts.jpg" alt="Steam Build Tool: Unity Cloud Build and Steam account settings, fields empty" loading="lazy"><span>Cloud Build · Steam</span></button>
+            <button data-img="assets/origins/steamtool-behaviour.jpg" aria-label="Open screenshot: upload settings"><img src="assets/origins/steamtool-behaviour.jpg" alt="Steam Build Tool: upload behaviour settings" loading="lazy"><span>Upload settings</span></button>
+          </div>
         </article>
 
         <article class="tile reveal" data-tilt>
@@ -397,7 +406,7 @@
     <section id="contact" class="section contact reveal">
       <p class="kicker">// next level</p>
       <h2>Let's build your next game.</h2>
-      <p class="sub">I'm available to start immediately and looking for a game-engineering role, remote or hybrid. I'm also open to contract work on SDK integration, purchases, localization or build automation.</p>
+      <p class="sub">I'm available to start immediately and open to every kind of game-engineering work: full-time, contract, freelance or part-time, remote, hybrid or onsite. Contract work on SDK integration, purchases, localization or build automation is welcome too.</p>
       <a class="btn btn-big" href="mailto:vschoudhary193@gmail.com">vschoudhary193@gmail.com</a>
       <ul class="socials">
         <li><a href="https://www.linkedin.com/in/vivek-choudhary-b84747128/" target="_blank" rel="noopener">LinkedIn</a></li>
