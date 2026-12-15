@@ -237,7 +237,10 @@
           "tag": "Purchases",
           "title": "Three stores, one grant",
           "text": "Steam microtransactions through a server-side C# microservice, Unity IAP on iOS (written from scratch) and Android, and Apple/Google receipt validation on the server.",
-          "mono": "replayed order → \"Replayed\", never granted twice"
+          "mono": "replayed order → \"Replayed\", never granted twice",
+          "ticks": [
+            "Automated iOS sandbox tests for every risky moment, including the app closing or the device shutting down mid-purchase"
+          ]
         },
         {
           "type": "text",
@@ -538,7 +541,7 @@
           }
         },
         {
-          "tag": "My own app · 2026 · private repo, going public",
+          "tag": "My own app · 2026",
           "title": "Komihon",
           "text": "I built it out of love for reading manga anywhere: one library for every reader, synced across every device. The Windows <strong>.exe</strong> works today. Next up: a light web app, Android, macOS, iOS and a native Linux app.",
           "ticks": [
@@ -546,7 +549,9 @@
             "Backup import with a check screen, a saved report and Undo",
             "Automated UI tests with Playwright, including lag checks"
           ],
-          "stack": "React · TypeScript · Vite · Fastify · Kotlin/JVM · Electron · 150 commits"
+          "stack": "React · TypeScript · Vite · Fastify · Kotlin/JVM · Electron · 150 commits",
+          "badge": "Work in progress",
+          "soon": "Repo link coming soon"
         },
         {
           "tag": "Research · 2026",
@@ -557,7 +562,9 @@
             "GPU shader translator: <strong>380 of 381</strong> shaders compile to SPIR-V",
             "Vulkan renderer: the menu and gameplay run at <strong>50–60 fps</strong>"
           ],
-          "stack": "C · x86-64 · Vulkan · SPIR-V · ~8,000 lines"
+          "stack": "C · x86-64 · Vulkan · SPIR-V · ~8,000 lines",
+          "badge": "Work in progress",
+          "soon": "Repo link coming soon"
         }
       ]
     },
@@ -591,7 +598,7 @@
         },
         {
           "title": "I test",
-          "text": "build, play-test, language review",
+          "text": "build, play-test, language review, automated purchase tests",
           "highlight": true
         },
         {
@@ -606,7 +613,8 @@
           "ticks": [
             "Claude Code skills: <code>localize</code> and <code>localize-card</code>",
             "The localization rules agents follow",
-            "CodeRabbit configured to review Unity prefabs and scenes"
+            "CodeRabbit configured to review Unity prefabs and scenes",
+            "20–25 iOS sandbox purchase test cases, run by Claude Code in the Xcode simulator I set up. I wrote them from 8 years of hands-on IAP testing: closing the app or shutting down the device mid-purchase, before and after the exact steps where a real player could get stuck"
           ]
         },
         {
