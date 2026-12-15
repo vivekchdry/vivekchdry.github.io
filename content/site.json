@@ -33,7 +33,7 @@
         "live": true
       },
       {
-        "text": "Full-time · contract · freelance · part-time · remote · hybrid · onsite"
+        "text": "Full-time · Contract · Freelance · Part-time · Remote · Hybrid · Onsite"
       }
     ],
     "greeting": "Hi, I'm",
@@ -322,24 +322,24 @@
           "items": [
             {
               "big": true,
-              "quote": "THREE working days later the entire game was functional in Chinese, Japanese, and Korean. Localization has never been implemented so fast.",
-              "by": "Brad Kraeling, Lead Game Engineer at Koin Games · 2026",
+              "quote": "Vivek ended up owning a lot of the tricky platform work on our team. He sorted out our mobile build issues, handled our SDK integrations, built the in-game purchases for both desktop and mobile, and added the localization system that got us into 25 languages, which turned out to be a huge win for our product.",
+              "by": "Brian Goble, Founder &amp; CTO at Koin Games · my manager · 2026",
               "link": {
                 "label": "LinkedIn",
                 "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/details/recommendations/"
               }
             },
             {
-              "quote": "Vivek is an engineer who is very thorough, thoughtful, and he is able to execute to high quality. … He has delivered a ton of quality to our game and was the owner of IAP setups, and localization",
-              "by": "Brad Kraeling · 2026"
+              "quote": "THREE working days later the entire game was functional in Chinese, Japanese, and Korean. Localization has never been implemented so fast.",
+              "by": "Brad Kraeling, Lead Game Engineer at Koin Games · 2026"
+            },
+            {
+              "quote": "One of my favorite things he built was a Steam upload tool right inside Unity. It made pushing our Mac and Windows builds quick and painless, and the whole team used it on every release.",
+              "by": "Brian Goble · 2026"
             },
             {
               "quote": "A person with a passionate mindset of game development … I worked with him and his knowledge is commendable! Highly recommended",
-              "by": "Devesh Beniwal, Unity Certified Professional · 2023",
-              "link": {
-                "label": "LinkedIn",
-                "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/details/recommendations/"
-              }
+              "by": "Devesh Beniwal, Unity Certified Professional · 2023"
             }
           ]
         }
@@ -705,7 +705,7 @@
       "nav": "Contact",
       "kicker": "next level",
       "title": "Let's build your next game.",
-      "sub": "Gameplay, UI, multiplayer, editor tools, SDKs, purchases, localization and build pipelines: whatever the game needs, I build it and see it through to release.<br>Available immediately · full-time · contract · freelance · part-time · remote · hybrid · onsite",
+      "sub": "Gameplay, UI, multiplayer, editor tools, SDKs, purchases, localization and build pipelines: whatever the game needs, I build it and see it through to release.<br>Available immediately · Full-time · Contract · Freelance · Part-time · Remote · Hybrid · Onsite",
       "socials": [
         {
           "label": "LinkedIn",
