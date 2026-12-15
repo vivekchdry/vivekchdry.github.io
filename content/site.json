@@ -12,7 +12,10 @@
     "photo": "assets/photo.jpg",
     "badge": "Player 1 · Lv. 8",
     "email": "vschoudhary193@gmail.com",
-    "cv": { "pdf": "assets/Vivek_Choudhary_CV.pdf", "label": "CV ↓" }
+    "cv": {
+      "pdf": "assets/Vivek_Choudhary_CV.pdf",
+      "label": "CV ↓"
+    }
   },
   "boot": {
     "title": "SYSTEM BOOT",
@@ -25,61 +28,173 @@
   },
   "hero": {
     "status": [
-      { "text": "Open to work · available immediately", "live": true },
-      { "text": "Full-time · contract · freelance · part-time · remote, hybrid or onsite" }
+      {
+        "text": "Open to work · available immediately",
+        "live": true
+      },
+      {
+        "text": "Full-time · contract · freelance · part-time · remote · hybrid · onsite"
+      }
     ],
     "greeting": "Hi, I'm",
     "rolePrefix": "I'm a",
-    "roles": ["Game Engineer.", "gameplay programmer.", "UI builder.", "localization engineer.", "agentic AI engineer."],
+    "roles": [
+      "Game Engineer.",
+      "gameplay programmer.",
+      "UI builder.",
+      "localization engineer.",
+      "agentic AI engineer."
+    ],
     "lede": "A game developer and a gamer first. For eight years I've built gameplay, UI and whole games in Unity, from a <strong>1,400-level cooking game</strong> to <strong>real-time multiplayer launchers</strong>. Most recently I helped build <strong>Origins TCG</strong>, whose Kickstarter raised <strong>$1.16M</strong>, and shipped it on Steam in <strong>25 languages</strong>. I work AI-native: I direct agents, review their work and prove it in the build.",
     "ctas": [
-      { "label": "See Origins TCG", "href": "#work" },
-      { "label": "Get in touch", "href": "#contact", "style": "ghost" }
+      {
+        "label": "See Origins TCG",
+        "href": "#work"
+      },
+      {
+        "label": "Get in touch",
+        "href": "#contact",
+        "style": "ghost"
+      }
     ],
     "card": {
       "title": "Game Engineer",
-      "lines": ["Unity · C#", "Steamworks · Unity IAP", "25 languages shipped", "Agentic AI workflow"],
+      "lines": [
+        "Unity · C#",
+        "Steamworks · Unity IAP",
+        "25 languages shipped",
+        "Agentic AI workflow"
+      ],
       "back": "VC"
     },
     "stats": [
-      { "value": 8, "label": "years shipping Unity games" },
-      { "value": 25, "label": "languages shipped in Origins TCG" },
-      { "value": 12, "suffix": "+", "label": "games and prototypes built" },
-      { "value": 900, "suffix": "+", "label": "commits, top committer on the game client" }
+      {
+        "value": 8,
+        "label": "years shipping Unity games"
+      },
+      {
+        "value": 25,
+        "label": "languages shipped in Origins TCG"
+      },
+      {
+        "value": 12,
+        "suffix": "+",
+        "label": "games and prototypes built"
+      },
+      {
+        "value": 900,
+        "suffix": "+",
+        "label": "commits, top committer on the game client"
+      }
     ]
   },
   "achievements": [
-    { "icon": "★", "title": "Helped ship a $1.16M Kickstarter game", "trigger": "#work .proof" },
-    { "icon": "🌐", "title": "25 languages shipped", "trigger": "#work .rows-2" },
-    { "icon": "🎮", "title": "12+ games built", "trigger": "#games .games" },
-    { "icon": "⚙", "title": "Agentic workflow unlocked", "trigger": "#ai .pipeline" }
+    {
+      "icon": "★",
+      "title": "Helped ship a $1.16M Kickstarter game",
+      "trigger": "#work .proof"
+    },
+    {
+      "icon": "🌐",
+      "title": "25 languages shipped",
+      "trigger": "#work .rows-2"
+    },
+    {
+      "icon": "🎮",
+      "title": "12+ games built",
+      "trigger": "#games .games"
+    },
+    {
+      "icon": "⚙",
+      "title": "Agentic workflow unlocked",
+      "trigger": "#ai .pipeline"
+    }
   ],
   "sections": [
     {
-      "type": "featured", "id": "work", "nav": "Work", "kicker": "featured project",
+      "type": "featured",
+      "id": "work",
+      "nav": "Work",
+      "kicker": "featured project",
       "title": "Origins TCG",
       "sub": "A competitive digital trading card game, live in Early Access on Steam (Windows/macOS). I worked on it from Jul 2025 to Dec 2026 as Game Engineer (official title: SDK Engineer) at Koin Games, via Intelegencia (OVE).",
       "proof": [
-        { "value": "$1,161,310", "label": "raised on Kickstarter" },
-        { "value": "3,932", "label": "backers · 1,161% of goal" },
-        { "value": "2 hrs", "label": "to pass $500K" },
-        { "value": "#1", "label": "Steam Trending Free · Very Positive, 1,200+ reviews" }
+        {
+          "value": "$1,161,310",
+          "label": "raised on Kickstarter"
+        },
+        {
+          "value": "3,932",
+          "label": "backers · 1,161% of goal"
+        },
+        {
+          "value": "2 hrs",
+          "label": "to pass $500K"
+        },
+        {
+          "value": "#1",
+          "label": "Steam Trending Free · Very Positive, 1,200+ reviews"
+        }
       ],
       "links": [
-        { "label": "Steam", "href": "https://store.steampowered.com/app/4429430/Origins_Trading_Card_Game/" },
-        { "label": "Kickstarter", "href": "https://www.kickstarter.com/projects/koingames/origins-trading-card-game-alpha-edition" },
-        { "label": "origins-tcg.com", "href": "https://www.origins-tcg.com/" }
+        {
+          "label": "Steam",
+          "href": "https://store.steampowered.com/app/4429430/Origins_Trading_Card_Game/"
+        },
+        {
+          "label": "Kickstarter",
+          "href": "https://www.kickstarter.com/projects/koingames/origins-trading-card-game-alpha-edition"
+        },
+        {
+          "label": "origins-tcg.com",
+          "href": "https://www.origins-tcg.com/"
+        }
       ],
       "note": "Figures as of Dec 2026.",
       "tiles": [
-        { "type": "video", "span": 3, "youtube": "7EFg0DN9MnI", "cover": "https://i.ytimg.com/vi/7EFg0DN9MnI/maxres2.jpg", "tag": "Gameplay trailer", "title": "See the game I helped ship", "text": "The official trailer from the Origins TCG channel. Click to play it here." },
-        { "type": "gallery", "span": 3, "tag": "In the build", "title": "Four scripts, one font pipeline", "images": [
-          { "src": "assets/origins/korean-lore.jpg", "alt": "Origins TCG card lore screen in Korean", "caption": "Korean · card lore" },
-          { "src": "assets/origins/thai-deck.jpg", "alt": "Origins TCG deck screen in Thai", "caption": "Thai · deck screen" },
-          { "src": "assets/origins/korean-settings.jpg", "alt": "Origins TCG settings screen in Korean", "caption": "Korean · settings" },
-          { "src": "assets/origins/language-list.jpg", "alt": "Origins TCG language list with Japanese and Chinese", "caption": "Language list" }
-        ] },
-        { "type": "text", "span": 2, "rows": 2, "tag": "Localization", "title": "From 1 to <span class=\"grad\">25 languages</span>",
+        {
+          "type": "video",
+          "span": 3,
+          "youtube": "7EFg0DN9MnI",
+          "cover": "https://i.ytimg.com/vi/7EFg0DN9MnI/maxresdefault.jpg",
+          "tag": "Gameplay trailer",
+          "title": "See the game I helped ship on Steam",
+          "text": "The official trailer from the Origins TCG channel. Click to play it here."
+        },
+        {
+          "type": "gallery",
+          "span": 3,
+          "tag": "In the build",
+          "title": "Four scripts, one font pipeline",
+          "images": [
+            {
+              "src": "assets/origins/korean-lore.jpg",
+              "alt": "Origins TCG card lore screen in Korean",
+              "caption": "Korean · card lore"
+            },
+            {
+              "src": "assets/origins/thai-deck.jpg",
+              "alt": "Origins TCG deck screen in Thai",
+              "caption": "Thai · deck screen"
+            },
+            {
+              "src": "assets/origins/korean-settings.jpg",
+              "alt": "Origins TCG settings screen in Korean",
+              "caption": "Korean · settings"
+            },
+            {
+              "src": "assets/origins/language-list.jpg",
+              "alt": "Origins TCG language list with Japanese and Chinese",
+              "caption": "Language list"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "span": 2,
+          "rows": 2,
+          "tag": "Localization",
+          "title": "From 1 to <span class=\"grad\">25 languages</span>",
           "text": "The game was English-only. I shipped it in 25 languages, with about 2,500 strings each across 10 string tables. <strong>Chinese and Japanese took 3 working days; Korean took 1.</strong>",
           "ticks": [
             "Made data-driven card ability text translatable across 3 repositories",
@@ -88,112 +203,530 @@
             "Live language switching, and starting in the player's Steam or device language"
           ],
           "chipsLabel": "Shipped languages",
-          "chips": ["en", "de", "es", "es-419", "fr", "it", "pt", "pt-BR", "ru", "zh-Hans", "zh-TW", "zh-HK", "ja", "ko", "pl", "th", "id", "tr", "cs", "hu", "nl", "sv", "uk", "ms", "vi"] },
-        { "type": "text", "tag": "Purchases", "title": "Three stores, one grant", "text": "Steam microtransactions through a C# microservice, Unity IAP on iOS (written from scratch) and Android, and server-side Apple/Google receipt validation.", "mono": "replayed order → \"Replayed\", never granted twice" },
-        { "type": "text", "tag": "CI", "title": "Loc Guard", "text": "A GitHub Actions check I wrote. It blocks pull requests with missing keys, hard-coded text or untranslated English, and files a Jira ticket for translation debt." },
-        { "type": "gallery", "span": 2, "tag": "Tools", "title": "Steam Build Tool", "text": "A Unity editor tool that turned manual SteamPipe uploads into one click. It picks up the macOS and Windows builds from Unity Cloud Build and uploads them to Steam, with per-build descriptions, logs, a run history and safe credential handling.", "images": [
-          { "src": "assets/origins/steamtool-upload.jpg", "alt": "Steam Build Tool: Download and Upload tab with auto and manual upload modes", "caption": "Download &amp; upload", "position": "top left" },
-          { "src": "assets/origins/steamtool-history.jpg", "alt": "Steam Build Tool: history of completed and cancelled runs", "caption": "Run history", "position": "top left" },
-          { "src": "assets/origins/steamtool-accounts.jpg", "alt": "Steam Build Tool: Unity Cloud Build and Steam account settings, fields empty", "caption": "Cloud Build · Steam", "position": "top left" },
-          { "src": "assets/origins/steamtool-behaviour.jpg", "alt": "Steam Build Tool: upload behaviour settings", "caption": "Upload settings", "position": "top left" }
-        ] },
-        { "type": "text", "tag": "SDKs &amp; platform", "title": "The layer under the game", "text": "Firebase across 5 environments, Singular, haptics, and push notifications (15+ types from one template). Fixed the Kotlin/Gradle conflict that broke Android builds." },
-        { "type": "quote", "span": 3, "quote": "the owner of IAP setups, and localization", "by": "Brad Kraeling, Lead Game Engineer at Koin Games", "link": { "label": "LinkedIn recommendation", "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/" } }
+          "chips": [
+            "English",
+            "German",
+            "Spanish (Spain)",
+            "Spanish (Latin America)",
+            "French",
+            "Italian",
+            "Portuguese",
+            "Portuguese (Brazil)",
+            "Russian",
+            "Chinese (Simplified)",
+            "Chinese (Taiwan)",
+            "Chinese (Hong Kong)",
+            "Japanese",
+            "Korean",
+            "Polish",
+            "Thai",
+            "Indonesian",
+            "Turkish",
+            "Czech",
+            "Hungarian",
+            "Dutch",
+            "Swedish",
+            "Ukrainian",
+            "Malay",
+            "Vietnamese"
+          ],
+          "chipsStyle": "list"
+        },
+        {
+          "type": "text",
+          "tag": "Purchases",
+          "title": "Three stores, one grant",
+          "text": "Steam microtransactions through a C# microservice, Unity IAP on iOS (written from scratch) and Android, and server-side Apple/Google receipt validation.",
+          "mono": "replayed order → \"Replayed\", never granted twice"
+        },
+        {
+          "type": "text",
+          "tag": "CI",
+          "title": "Loc Guard",
+          "text": "A GitHub Actions check I wrote. It blocks pull requests with missing keys, hard-coded text or untranslated English. Any translation debt becomes a Jira ticket, assigned to whoever merged it."
+        },
+        {
+          "type": "gallery",
+          "span": 2,
+          "tag": "Tools",
+          "title": "Steam Build Tool",
+          "text": "A Unity editor tool that turned manual SteamPipe uploads into one click. It picks up the macOS and Windows builds from Unity Cloud Build and uploads them to Steam, with per-build descriptions, logs, a run history and safe credential handling.",
+          "images": [
+            {
+              "src": "assets/origins/steamtool-upload.jpg",
+              "alt": "Steam Build Tool: Download and Upload tab with auto and manual upload modes",
+              "caption": "Download + upload",
+              "position": "top left"
+            },
+            {
+              "src": "assets/origins/steamtool-history.jpg",
+              "alt": "Steam Build Tool: history of completed and cancelled runs",
+              "caption": "Run history",
+              "position": "top left"
+            },
+            {
+              "src": "assets/origins/steamtool-accounts.jpg",
+              "alt": "Steam Build Tool: Unity Cloud Build and Steam account settings, fields empty",
+              "caption": "Cloud Build · Steam",
+              "position": "top left"
+            },
+            {
+              "src": "assets/origins/steamtool-behaviour.jpg",
+              "alt": "Steam Build Tool: upload behaviour settings",
+              "caption": "Upload settings",
+              "position": "top left"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tag": "SDKs &amp; platform",
+          "title": "The layer under the game",
+          "text": "Firebase across 5 environments, Singular, haptics, and push notifications (15+ types from one template). Fixed the Kotlin/Gradle conflict that broke Android builds."
+        },
+        {
+          "type": "text",
+          "tag": "Tools · built by hand",
+          "title": "Firebase Environment Switcher",
+          "text": "A Unity editor tool I wrote myself, without AI. One click moves the game between its 5 Firebase environments from a JSON config, sets the matching compile flags and adds menu shortcuts."
+        },
+        {
+          "type": "quotes",
+          "span": 2,
+          "tag": "Players on Steam",
+          "title": "What players say",
+          "items": [
+            {
+              "quote": "the most I've ever played a TCG in such a short amount of time",
+              "by": "Steam review · 224 hrs played"
+            },
+            {
+              "quote": "A delightful mix of Marvel Snap and Magic: The Gathering",
+              "by": "Steam review · 65 hrs played"
+            },
+            {
+              "quote": "it's what Hearthstone should have become",
+              "by": "Steam review · 197 hrs played"
+            }
+          ],
+          "link": {
+            "label": "All reviews on Steam",
+            "href": "https://steamcommunity.com/app/4429430/reviews/"
+          }
+        },
+        {
+          "type": "quotes",
+          "span": 3,
+          "tag": "Recommendations",
+          "title": "What teammates say",
+          "items": [
+            {
+              "big": true,
+              "quote": "THREE working days later the entire game was functional in Chinese, Japanese, and Korean. Localization has never been implemented so fast.",
+              "by": "Brad Kraeling, Lead Game Engineer at Koin Games · 2026",
+              "link": {
+                "label": "LinkedIn",
+                "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/details/recommendations/"
+              }
+            },
+            {
+              "quote": "Vivek is an engineer who is very thorough, thoughtful, and he is able to execute to high quality. … He has delivered a ton of quality to our game and was the owner of IAP setups, and localization",
+              "by": "Brad Kraeling · 2026"
+            },
+            {
+              "quote": "A person with a passionate mindset of game development … I worked with him and his knowledge is commendable! Highly recommended",
+              "by": "Devesh Beniwal, Unity Certified Professional · 2023",
+              "link": {
+                "label": "LinkedIn",
+                "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/details/recommendations/"
+              }
+            }
+          ]
+        }
       ]
     },
     {
-      "type": "games", "id": "games", "nav": "Games", "kicker": "play it · watch it",
+      "type": "games",
+      "id": "games",
+      "nav": "Games",
+      "kicker": "play it · watch it",
       "title": "Games I've built",
       "sub": "I built every game here, gameplay and UI included. Links are live, and the video cards play right here.",
       "games": [
-        { "title": "Shoot 'em up Redefined", "meta": "My own prototype · Unity", "text": "My own prototype, where I learned Unity's component architecture: each ship is built from swappable input, movement and rotation modules with ScriptableObject data, plus object pooling, enemy waves and a health/armour HUD. I set it aside early when I joined my first studio.", "media": { "type": "clip", "src": "assets/clips/shmup.mp4", "poster": "assets/clips/shmup.jpg", "youtube": "LC_GnUAbnJo" }, "link": { "label": "Watch from part 1", "href": "https://www.youtube.com/watch?v=CTJ1Mk5gwmU" } },
-        { "title": "PanzerKrieg", "meta": "Personal project · Photon PUN 2", "text": "My own top-down online tank battler in Photon PUN 2, almost finished: tank classes, match rounds, shooting, flamethrowers, AI turrets, scoring, pause menu and the full HUD. I wrote every line of gameplay code.", "media": { "type": "clip", "src": "assets/clips/panzerkrieg.mp4", "poster": "assets/clips/panzerkrieg.jpg", "youtube": "QwvdA3UY1Co" } },
-        { "title": "Mr. 45 – Hard To Kill", "meta": "Logic Simplified · Mobile FPS", "text": "Story-driven mobile shooter with upgradeable weapons.", "media": { "type": "image", "src": "assets/games/mr45.jpg", "alt": "Mr. 45 gameplay: a rocket launcher firing at a police car", "width": 800, "height": 450 }, "link": { "label": "TapTap", "href": "https://www.taptap.io/app/295926" } },
-        { "title": "Taubola", "meta": "StudioKrew · 2021 · Socket.IO", "text": "Real-time multiplayer bingo, built from scratch with the observer pattern.", "media": { "type": "image", "src": "assets/games/taubola.jpg", "alt": "Taubola bingo tickets and logo", "width": 800, "height": 450 }, "link": { "label": "Case study", "href": "https://studiokrew.com/projects/Taubola-Online-Bingo-Game-project" } },
-        { "title": "Kitchen Clout", "meta": "Logic Simplified · 2021–24", "text": "A cooking game with 1,400+ levels across cities and themes; Facebook login and Branch.io invites to play with friends.", "media": { "type": "image", "src": "assets/games/kitchenclout.jpg", "alt": "Kitchen Clout title screen with the cast", "width": 800, "height": 450 }, "link": { "label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.tymediaus.kitchenclout" } },
-        { "title": "Arrow Kill", "meta": "Dotsquares · 2019 · 2.5D", "text": "Archery game with 25 hand-crafted levels.", "media": { "type": "image", "src": "assets/games/arrowkill.jpg", "alt": "Arrow Kill gameplay: two archers on floating islands", "width": 800, "height": 450 }, "link": { "label": "GameLoop", "href": "https://www.gameloop.com/game/arcade/com.dots.ArrowKill" } },
-        { "title": "Chat'N'Drive", "meta": "Dotsquares · 2019 · prototype", "text": "Tilt to steer through traffic while replying to chat messages.", "media": { "type": "youtube", "youtube": "Vs4a5z7L3P0" } },
-        { "title": "Number Cruncher Rush", "meta": "Dotsquares · 2018–19", "text": "A play-and-learn number game for kids.", "media": { "type": "image", "src": "assets/games/numbercruncher.jpg", "alt": "Number Cruncher title screen", "width": 800, "height": 370 }, "link": { "label": "Game page", "href": "https://www.facebook.com/NumberCruncherRush/" } }
+        {
+          "title": "Shoot 'em up Redefined",
+          "meta": "My own prototype · Unity",
+          "text": "My own prototype, where I learned Unity's component architecture: each ship is built from swappable input, movement and rotation modules with ScriptableObject data, plus object pooling, enemy waves and a health/armour HUD. I set it aside early when I joined my first studio.",
+          "media": {
+            "type": "clip",
+            "src": "assets/clips/shmup.mp4",
+            "poster": "assets/clips/shmup.jpg",
+            "youtube": "LC_GnUAbnJo"
+          },
+          "link": {
+            "label": "Watch from part 1",
+            "href": "https://www.youtube.com/watch?v=CTJ1Mk5gwmU"
+          }
+        },
+        {
+          "title": "PanzerKrieg",
+          "meta": "Personal project · Photon PUN 2",
+          "text": "My own top-down online tank battler in Photon PUN 2, almost finished: tank classes, match rounds, shooting, flamethrowers, AI turrets, scoring, pause menu and the full HUD. I wrote every line of gameplay code.",
+          "media": {
+            "type": "clip",
+            "src": "assets/clips/panzerkrieg.mp4",
+            "poster": "assets/clips/panzerkrieg.jpg",
+            "youtube": "QwvdA3UY1Co"
+          }
+        },
+        {
+          "title": "Mr. 45 – Hard To Kill",
+          "meta": "Logic Simplified · Mobile FPS",
+          "text": "Story-driven mobile shooter with upgradeable weapons.",
+          "media": {
+            "type": "image",
+            "src": "assets/games/mr45.jpg",
+            "alt": "Mr. 45 gameplay: a rocket launcher firing at a police car",
+            "width": 800,
+            "height": 450
+          },
+          "link": {
+            "label": "TapTap",
+            "href": "https://www.taptap.io/app/295926"
+          }
+        },
+        {
+          "title": "Taubola",
+          "meta": "StudioKrew · 2021 · Socket.IO",
+          "text": "Real-time multiplayer bingo, built from scratch with the observer pattern.",
+          "media": {
+            "type": "image",
+            "src": "assets/games/taubola.jpg",
+            "alt": "Taubola bingo tickets and logo",
+            "width": 800,
+            "height": 450
+          },
+          "link": {
+            "label": "Case study",
+            "href": "https://studiokrew.com/projects/Taubola-Online-Bingo-Game-project"
+          }
+        },
+        {
+          "title": "Kitchen Clout",
+          "meta": "Logic Simplified · 2021–24",
+          "text": "A cooking game with 1,400+ levels across cities and themes; Facebook login and Branch.io invites to play with friends.",
+          "media": {
+            "type": "image",
+            "src": "assets/games/kitchenclout.jpg",
+            "alt": "Kitchen Clout title screen with the cast",
+            "width": 800,
+            "height": 450
+          },
+          "link": {
+            "label": "Google Play",
+            "href": "https://play.google.com/store/apps/details?id=com.tymediaus.kitchenclout"
+          }
+        },
+        {
+          "title": "Arrow Kill",
+          "meta": "Dotsquares · 2019 · 2.5D",
+          "text": "Archery game with 25 hand-crafted levels.",
+          "media": {
+            "type": "image",
+            "src": "assets/games/arrowkill.jpg",
+            "alt": "Arrow Kill gameplay: two archers on floating islands",
+            "width": 800,
+            "height": 450
+          },
+          "link": {
+            "label": "GameLoop",
+            "href": "https://www.gameloop.com/game/arcade/com.dots.ArrowKill"
+          }
+        },
+        {
+          "title": "Chat'N'Drive",
+          "meta": "Dotsquares · 2019 · prototype",
+          "text": "Tilt to steer through traffic while replying to chat messages.",
+          "media": {
+            "type": "youtube",
+            "youtube": "Vs4a5z7L3P0"
+          }
+        },
+        {
+          "title": "Number Cruncher Rush",
+          "meta": "Dotsquares · 2018–19",
+          "text": "A play-and-learn number game for kids.",
+          "media": {
+            "type": "image",
+            "src": "assets/games/numbercruncher.jpg",
+            "alt": "Number Cruncher title screen",
+            "width": 800,
+            "height": 370
+          },
+          "link": {
+            "label": "Game page",
+            "href": "https://www.facebook.com/NumberCruncherRush/"
+          }
+        }
       ],
       "more": {
         "title": "Also built (no public page)",
         "games": [
-          { "title": "Casino Pits", "meta": "StudioKrew · 2020", "text": "A casino game app with games inside. I built the app, laid out all its UI from the art, made the Tricky Cup aiming game and merged in Teen Patti.", "media": { "type": "poster", "text": "CASINO<br>PITS", "from": "#6d28d9", "to": "#f59e0b" } },
-          { "title": "KrewGames", "meta": "StudioKrew · 2021", "text": "A multi-game platform in the style of MPL. I built the whole launcher and its UI: single and multiplayer games played with coins earned or bought, plus leaderboards. My games for it: a multiplayer go-kart racer (Unity's Karting template rebuilt with Photon) and a 3D item-matching puzzle.", "media": { "type": "poster", "text": "KREW<br>GAMES", "from": "#0e7490", "to": "#22d3ee" } }
+          {
+            "title": "Casino Pits",
+            "meta": "StudioKrew · 2020",
+            "text": "A casino game app with games inside. I built the app, laid out all its UI from the art, made the Tricky Cup aiming game and merged in Teen Patti.",
+            "media": {
+              "type": "poster",
+              "text": "CASINO<br>PITS",
+              "from": "#6d28d9",
+              "to": "#f59e0b"
+            }
+          },
+          {
+            "title": "KrewGames",
+            "meta": "StudioKrew · 2021",
+            "text": "A multi-game platform in the style of MPL. I built the whole launcher and its UI: single and multiplayer games played with coins earned or bought, plus leaderboards. My games for it: a multiplayer go-kart racer (Unity's Karting template rebuilt with Photon) and a 3D item-matching puzzle.",
+            "media": {
+              "type": "poster",
+              "text": "KREW<br>GAMES",
+              "from": "#0e7490",
+              "to": "#22d3ee"
+            }
+          }
         ]
       },
       "lab": {
-        "summary": "Learning lab: self-taught Unreal Engine 5 (about 3 months, 2023) and tools",
+        "summary": "Learning lab: self-taught Unreal Engine 5",
         "items": [
-          { "href": "https://www.youtube.com/watch?v=vvkfYXCt7vo", "src": "assets/clips/cryptraider.mp4", "poster": "assets/clips/cryptraider.jpg", "label": "Crypt Raider (UE5 course project)" },
-          { "href": "https://www.youtube.com/watch?v=OtCro-WRz4c", "src": "assets/clips/unrealproto.mp4", "poster": "assets/clips/unrealproto.jpg", "label": "First Unreal prototype: physics destruction (UE5 tutorial project)" },
-          { "type": "repo", "href": "https://github.com/vivekchdry/U.O.T.G-using-JSON-File", "label": "Unity Object Template Generator (JSON)" }
+          {
+            "href": "https://www.youtube.com/watch?v=vvkfYXCt7vo",
+            "src": "assets/clips/cryptraider.mp4",
+            "poster": "assets/clips/cryptraider.jpg",
+            "label": "Crypt Raider (UE5 course project)"
+          },
+          {
+            "href": "https://www.youtube.com/watch?v=OtCro-WRz4c",
+            "src": "assets/clips/unrealproto.mp4",
+            "poster": "assets/clips/unrealproto.jpg",
+            "label": "First Unreal prototype: physics destruction (UE5 tutorial project)"
+          }
         ]
       }
     },
     {
-      "type": "quests", "id": "side", "nav": "Side quests", "kicker": "side quests · built with AI agents",
+      "type": "quests",
+      "id": "side",
+      "nav": "Side quests",
+      "kicker": "side quests · built with AI agents",
       "title": "What I build when nobody asks",
       "sub": "Personal projects where I set the goal, wrote the spec and milestones, directed Claude Code agents, and tested every step. This website is one of them, and it's open source.",
       "items": [
-        { "tag": "Open source · 2026 · this website", "title": "game-dev-portfolio",
+        {
+          "tag": "Open source · 2026 · this website",
+          "title": "game-dev-portfolio",
           "text": "The site you're looking at, released as a free template for game developers. One JSON file drives the whole page: a 3D holographic player card, a neon HUD, a boot screen, achievement pop-ups and scroll animation, deployed to GitHub Pages by GitHub Actions.",
-          "ticks": ["3D player card in Three.js, built from my photo and data, flips and spins", "Scroll motion with GSAP; 3D loads only when the device can run it", "Respects reduced motion and works without JavaScript"],
+          "ticks": [
+            "3D player card in Three.js, built from my photo and data, flips and spins",
+            "Scroll motion with GSAP; 3D loads only when the device can run it",
+            "Respects reduced motion and works without JavaScript"
+          ],
           "stack": "Three.js · GSAP · esbuild · GitHub Actions · built with Claude Code",
-          "link": { "label": "Source on GitHub", "href": "https://github.com/vivekchdry/game-dev-portfolio" } },
-        { "tag": "My own app · 2026 · private repo, going public", "title": "Komihon",
-          "text": "I built it out of love for reading manga anywhere. The goal is one app for every reader: one library, synced across web, Windows, macOS, iPhone and Android. The Windows <strong>.exe</strong> works today, and the rest is on the way.",
-          "ticks": ["Library, updates, history, categories and select mode, built in 18 milestones", "Backup import with a check screen, a saved report and Undo", "Automated UI tests with Playwright, including lag checks"],
-          "stack": "React · TypeScript · Vite · Fastify · Kotlin/JVM · Electron · 150 commits" },
-        { "tag": "Research · 2026", "title": "PS4 → native PC port",
+          "link": {
+            "label": "Source on GitHub",
+            "href": "https://github.com/vivekchdry/game-dev-portfolio"
+          }
+        },
+        {
+          "tag": "My own app · 2026 · private repo, going public",
+          "title": "Komihon",
+          "text": "I built it out of love for reading manga anywhere: one library for every reader, synced across every device. The Windows <strong>.exe</strong> works today. Next up: a light web app, Android, macOS, iOS and a native Linux app.",
+          "ticks": [
+            "Library, updates, history, categories and select mode, built in 18 milestones",
+            "Backup import with a check screen, a saved report and Undo",
+            "Automated UI tests with Playwright, including lag checks"
+          ],
+          "stack": "React · TypeScript · Vite · Fastify · Kotlin/JVM · Electron · 150 commits"
+        },
+        {
+          "tag": "Research · 2026",
+          "title": "PS4 → native PC port",
           "text": "A from-scratch runtime that runs a PS4 Unity game's own code natively on Windows, with no emulation. It supplies everything the console would: the loader, system functions, GPU and display.",
-          "ticks": ["Loader, linker and PC versions of the console's system functions", "GPU shader translator: <strong>380 of 381</strong> shaders compile to SPIR-V", "Vulkan renderer: the menu and gameplay run at <strong>50–60 fps</strong>"],
-          "stack": "C · x86-64 · Vulkan · SPIR-V · ~8,000 lines" }
+          "ticks": [
+            "Loader, linker and PC versions of the console's system functions",
+            "GPU shader translator: <strong>380 of 381</strong> shaders compile to SPIR-V",
+            "Vulkan renderer: the menu and gameplay run at <strong>50–60 fps</strong>"
+          ],
+          "stack": "C · x86-64 · Vulkan · SPIR-V · ~8,000 lines"
+        }
       ]
     },
     {
-      "type": "pipeline", "id": "ai", "nav": "AI workflow", "kicker": "how I work",
+      "type": "pipeline",
+      "id": "ai",
+      "nav": "AI workflow",
+      "kicker": "how I work",
       "title": "Agentic coding, human-verified",
-      "sub": "I was the first to bring AI into the Origins team's workflow: from ChatGPT with manual code checks, to Claude chat, to Claude Code with agentic coding and automated tests. AI agents and test bots wrote much of the first draft; I directed them and inspected their work. My job was the requirements, the review and the proof that it works. This was the loop:",
+      "sub": "I was the first to bring AI into the Origins team's workflow: from ChatGPT with manual code checks, to Claude chat, to Claude Code with agentic coding and automated tests. Agents write much of the first draft; I own everything around it: the requirements, the plan, the rules, the testing and the merge. I treat a client's game as my own, so its setbacks are mine and its success is mine. This is the loop:",
       "steps": [
-        { "title": "Ticket", "text": "clear requirement, edge cases" },
-        { "title": "AI implements", "text": "Claude Code, project rules in CLAUDE.md" },
-        { "title": "AI review", "text": "independent reviewer + CodeRabbit" },
-        { "title": "I verify", "text": "build, play-test, native-speaker check", "highlight": true },
-        { "title": "Human merge", "text": "no AI merges to main" }
+        {
+          "title": "Ticket",
+          "text": "clear requirement and edge cases"
+        },
+        {
+          "title": "Plan &amp; design",
+          "text": "I plan the approach and design the UI"
+        },
+        {
+          "title": "Rules",
+          "text": "CLAUDE.md, skills and project rules"
+        },
+        {
+          "title": "AI builds",
+          "text": "Claude Code writes the first draft"
+        },
+        {
+          "title": "AI review",
+          "text": "independent reviewer + CodeRabbit"
+        },
+        {
+          "title": "I test",
+          "text": "build, play-test, language review",
+          "highlight": true
+        },
+        {
+          "title": "I merge",
+          "text": "I own the result, good or bad",
+          "highlight": true
+        }
       ],
       "cards": [
-        { "title": "What I wrote for the loop", "ticks": ["Claude Code skills: <code>localize</code> and <code>localize-card</code>", "The localization rules agents follow", "CodeRabbit set up to review Unity prefabs and scenes"] },
-        { "title": "What I designed or helped shape", "ticks": ["A build skill that starts and tracks the 4 Steam builds in Unity Build Automation", "Helped shape the team's \"rough idea → ticket → pull request\" workflow", "Loc Guard CI with automatic Jira tickets"] },
-        { "title": "Where human judgment won", "ticks": ["AI review caught a race where two Prestige purchases could run at once; I fixed and re-tested it", "Held machine-translated wording back until native speakers checked it"] }
+        {
+          "title": "What I wrote for the loop",
+          "ticks": [
+            "Claude Code skills: <code>localize</code> and <code>localize-card</code>",
+            "The localization rules agents follow",
+            "CodeRabbit set up to review Unity prefabs and scenes"
+          ]
+        },
+        {
+          "title": "What I designed or helped shape",
+          "ticks": [
+            "A build skill that starts and tracks the 4 Steam builds in Unity Build Automation",
+            "Helped shape the team's \"rough idea → ticket → pull request\" workflow",
+            "Loc Guard CI with automatic Jira tickets"
+          ]
+        },
+        {
+          "title": "Where human judgment won",
+          "ticks": [
+            "AI review caught a race where two Prestige purchases could run at once; I fixed and re-tested it",
+            "Google Play kept rejecting the app bundle and the agent couldn't tell why. I traced it to a Unity publishing setting that has to be off for the upload to pass",
+            "For Steam bundles I wrote the plan and the design. The agent got the UI right but not the logic, so I steered it back to the spec",
+            "Held machine-translated wording back until fluent reviewers signed it off"
+          ]
+        }
       ]
     },
     {
-      "type": "timeline", "id": "journey", "nav": "Journey", "kicker": "journey",
+      "type": "timeline",
+      "id": "journey",
+      "nav": "Journey",
+      "kicker": "journey",
       "title": "8 years, 4 studios",
       "items": [
-        { "date": "Jul 2025 – Dec 2026", "title": "Game Engineer", "titleNote": "(official title: SDK Engineer)", "org": "Koin Games, via Intelegencia (OVE) · Remote", "text": "Origins TCG: localization to 25 languages, purchases on 3 stores, SDKs, Steam release tooling and AI-driven DevOps." },
-        { "date": "Apr 2025 – Jul 2025", "title": "Career break: professional development", "text": "Rest, new tools and small prototypes.", "muted": true },
-        { "date": "Aug 2021 – Apr 2025", "title": "Senior Unity Game Developer", "org": "Logic Simplified · Dehradun", "text": "Ran 3–4 live mobile games at once; the team's go-to person for Gradle, Xcode and SDK problems; worked directly with clients." },
-        { "date": "Oct 2020 – Jul 2021", "title": "Lead Unity Game Developer", "org": "StudioKrew · New Delhi", "text": "Led 4 developers; built a multi-game launcher of real-time multiplayer games and a Paytm-linked coin economy." },
-        { "date": "Sep 2018 – Nov 2019", "title": "Unity Game Developer", "org": "Dotsquares · Jaipur", "text": "Prototypes and hyper-casual games from scratch." }
+        {
+          "date": "Jul 2025 – Dec 2026",
+          "title": "Game Engineer",
+          "titleNote": "(official title: SDK Engineer)",
+          "org": "Koin Games, via Intelegencia (OVE) · Remote",
+          "text": "Origins TCG: localization to 25 languages, purchases on 3 stores, SDKs, Steam release tooling and AI-driven DevOps."
+        },
+        {
+          "date": "Apr 2025 – Jul 2025",
+          "title": "Career break: professional development",
+          "text": "Rest, new tools and small prototypes.",
+          "muted": true
+        },
+        {
+          "date": "Aug 2021 – Apr 2025",
+          "title": "Senior Unity Game Developer",
+          "org": "Logic Simplified · Dehradun",
+          "text": "Ran 3–4 live mobile games at once; the team's go-to person for Gradle, Xcode and SDK problems; worked directly with clients."
+        },
+        {
+          "date": "Oct 2020 – Jul 2021",
+          "title": "Lead Unity Game Developer",
+          "org": "StudioKrew · New Delhi",
+          "text": "Led 4 developers; built a multi-game launcher of real-time multiplayer games and a Paytm-linked coin economy."
+        },
+        {
+          "date": "Sep 2018 – Nov 2019",
+          "title": "Unity Game Developer",
+          "org": "Dotsquares · Jaipur",
+          "text": "Prototypes and hyper-casual games from scratch."
+        }
       ],
       "loadout": {
         "title": "Loadout",
-        "hot": ["Unity 6", "C#", "Steamworks", "Unity IAP 5", "Claude Code"],
-        "chips": ["StoreKit", "Google Play Billing", "Unity Localization", "TextMeshPro", "Firebase", "Singular", "Beamable C# microservices", "Photon PUN 2", "Socket.IO", "GitHub Actions", "Unity Build Automation", "CodeRabbit", "Gradle", "Xcode", "Docker", "Git", "Jira", "Three.js", "GSAP"]
+        "hot": [
+          "Unity 6",
+          "C#",
+          "Steamworks",
+          "Unity IAP 5",
+          "Claude Code"
+        ],
+        "chips": [
+          "StoreKit",
+          "Google Play Billing",
+          "Unity Localization",
+          "TextMeshPro",
+          "Firebase",
+          "Singular",
+          "Beamable C# microservices",
+          "Photon PUN 2",
+          "Socket.IO",
+          "GitHub Actions",
+          "Unity Build Automation",
+          "CodeRabbit",
+          "Gradle",
+          "Xcode",
+          "Docker",
+          "Git",
+          "Jira",
+          "Three.js",
+          "GSAP"
+        ]
       }
     },
     {
-      "type": "contact", "id": "contact", "nav": "Contact", "kicker": "next level",
+      "type": "contact",
+      "id": "contact",
+      "nav": "Contact",
+      "kicker": "next level",
       "title": "Let's build your next game.",
-      "sub": "I'm available to start immediately and open to every kind of game-engineering work: full-time, contract, freelance or part-time, remote, hybrid or onsite. Contract work on SDK integration, purchases, localization or build automation is welcome too.",
+      "sub": "Gameplay, UI, multiplayer, editor tools, SDKs, purchases, localization and build pipelines: whatever the game needs, I build it and see it through to release.<br>Available immediately · full-time · contract · freelance · part-time · remote · hybrid · onsite",
       "socials": [
-        { "label": "LinkedIn", "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/" },
-        { "label": "GitHub", "href": "https://github.com/vivekchdry" },
-        { "label": "YouTube", "href": "https://www.youtube.com/@vivekgamedev" },
-        { "label": "CV (PDF)", "href": "assets/Vivek_Choudhary_CV.pdf" },
-        { "label": "Résumé (Word)", "href": "assets/Vivek_Choudhary_Resume.docx" }
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/vivekchdry"
+        },
+        {
+          "label": "YouTube",
+          "href": "https://www.youtube.com/@vivekgamedev"
+        },
+        {
+          "label": "CV (PDF)",
+          "href": "assets/Vivek_Choudhary_CV.pdf"
+        },
+        {
+          "label": "Résumé (Word)",
+          "href": "assets/Vivek_Choudhary_Resume.docx"
+        }
       ]
     }
   ],
