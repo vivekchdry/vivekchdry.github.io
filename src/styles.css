@@ -121,10 +121,11 @@
   .hero h1 { font-size: clamp(3rem, 9vw, 7rem); margin-top: 1.3rem; font-weight: 700; text-transform: uppercase; line-height: .95; }
   .hero .hi { display: block; font: 500 clamp(.95rem, 2vw, 1.2rem) var(--mono); color: var(--cyan); letter-spacing: .1em; margin-bottom: .6rem; text-transform: none; }
   .hero h1 .grad { display: inline-block; filter: drop-shadow(0 0 24px color-mix(in oklch, var(--violet) 45%, transparent)); }
-  .role { font: 600 clamp(1.2rem, 2.8vw, 1.8rem) var(--display); margin-top: 1.1rem; color: var(--muted); }
+  .role { font: 600 clamp(1.2rem, 2.8vw, 1.8rem) var(--display); margin-top: 1.1rem; color: oklch(0.84 0.02 270); text-shadow: 0 0 14px oklch(0.12 0.03 280 / .9); }
   .typed { color: #fff; text-shadow: var(--glow-c); }
   .caret { display: inline-block; width: .55em; height: 1em; margin-left: 4px; vertical-align: -0.12em; background: var(--cyan); animation: blink 1s steps(1) infinite; }
-  .lede { max-width: 640px; margin-top: 1.2rem; color: var(--muted); font-size: 1.12rem; }
+  .lede { max-width: 660px; margin-top: 1.2rem; color: oklch(0.9 0.015 270); font-size: 1.2rem; font-weight: 500; line-height: 1.7;
+    text-shadow: 0 1px 2px oklch(0.12 0.03 280 / .95), 0 0 12px oklch(0.12 0.03 280 / .9), 0 0 24px oklch(0.12 0.03 280 / .7); }
   .cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
 
   .hero-stage { position: relative; aspect-ratio: 5 / 7; width: min(100%, 400px); justify-self: center; display: grid; place-items: center; }
