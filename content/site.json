@@ -292,17 +292,17 @@
           "span": 2,
           "tag": "Purchases · testing",
           "title": "iOS sandbox purchase tests",
-          "text": "I set up Xcode and the iOS simulator, then wrote 20–25 test cases from 8 years of testing purchases by hand. Claude Code ran them in the sandbox, including closing the app or shutting down the device before and after each crucial step, where a real player could get stuck.",
+          "text": "I set up Xcode and the iOS simulator, then wrote 20–25 test cases from 8 years of testing purchases by hand. Claude Code ran them in the sandbox through its iOS Simulator pane, including closing the app or shutting down the device before and after each crucial step, where a real player could get stuck.",
           "images": [
             {
               "src": "assets/origins/ios-sandbox-purchase.jpg",
-              "alt": "Origins TCG in the iOS simulator showing an Xcode sandbox purchase sheet for a Prestige Point Card",
-              "caption": "Sandbox purchase sheet"
+              "alt": "Claude Code desktop app running a sandbox purchase test: an Xcode sandbox purchase sheet in the iOS simulator beside the Claude chat prompt",
+              "caption": "Claude Code running a sandbox purchase"
             },
             {
               "src": "assets/origins/ios-sandbox-boot.jpg",
-              "alt": "Origins TCG loading screen running in the iOS simulator on iPad",
-              "caption": "Origins on the iPad simulator"
+              "alt": "Origins TCG in the iOS simulator, mirrored in the Claude Code iOS Simulator pane",
+              "caption": "Claude Code's iOS Simulator pane"
             }
           ]
         },
