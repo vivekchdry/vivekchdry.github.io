@@ -4,7 +4,8 @@
     "description": "Vivek Choudhary, game engineer: Unity & C#, Steam, iOS & Android, AI-assisted development and build automation. Took Origins TCG from English-only to 25 languages.",
     "ogDescription": "Unity & C# · Steam, iOS & Android · agentic AI development & build automation.",
     "url": "https://vivekchdry.github.io/",
-    "lang": "en"
+    "lang": "en",
+    "ogImage": "https://vivekchdry.github.io/assets/og.jpg"
   },
   "person": {
     "name": "Vivek Choudhary",
