@@ -118,7 +118,7 @@ function tile(t) {
     case "gallery":
       return `<article class="tile hud tile-gallery reveal${span}">
           ${top}${when(t.text, (x) => `<p>${x}</p>`)}
-          <div class="shots">${t.images.map((im) => `<button data-img="${esc(im.src)}" aria-label="Open screenshot: ${esc(im.caption || im.alt)}"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" loading="lazy"${im.position ? ` style="object-position:${esc(im.position)}"` : ""}><span>${im.caption || ""}</span></button>`).join("")}</div>
+          <div class="shots"${t.images.length < 4 ? ` style="--shots:${t.images.length}"` : ""}>${t.images.map((im) => `<button data-img="${esc(im.src)}" aria-label="Open screenshot: ${esc(im.caption || im.alt)}"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" loading="lazy"${im.position ? ` style="object-position:${esc(im.position)}"` : ""}><span>${im.caption || ""}</span></button>`).join("")}</div>
         </article>`;
     case "quotes":
       return `<article class="tile hud tile-quotes reveal${span}">
