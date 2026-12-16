@@ -525,13 +525,15 @@
             "href": "https://www.youtube.com/watch?v=vvkfYXCt7vo",
             "src": "assets/clips/cryptraider.mp4",
             "poster": "assets/clips/cryptraider.jpg",
-            "label": "Crypt Raider (UE5 course project)"
+            "title": "Crypt Raider",
+            "meta": "UE5 · course project"
           },
           {
             "href": "https://www.youtube.com/watch?v=OtCro-WRz4c",
             "src": "assets/clips/unrealproto.mp4",
             "poster": "assets/clips/unrealproto.jpg",
-            "label": "First Unreal prototype: physics destruction (UE5 tutorial project)"
+            "title": "Physics destruction",
+            "meta": "UE5 · my first Unreal prototype"
           }
         ]
       }

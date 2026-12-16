@@ -229,14 +229,6 @@
     span { font: 700 clamp(1.5rem, 4vw, 2rem)/1 var(--display); letter-spacing: .08em; color: #fff; text-shadow: 0 0 24px oklch(1 0 0 / .4); } }
   .subhead { font-size: 1.3rem; margin: 2.6rem 0 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
   .games-mini .thumb { aspect-ratio: 21 / 9; }
-  .lab { margin-top: 1.6rem; padding: 1rem 1.3rem; border-style: dashed;
-    summary { cursor: pointer; font-weight: 600; color: var(--muted); &:hover { color: #fff; } }
-    &[open] summary { margin-bottom: 1rem; } }
-  .lab-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    a { text-decoration: none; border-radius: 4px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; transition: border-color .3s; &:hover { border-color: var(--cyan); } }
-    a > span:last-child { padding: .7rem .9rem; font-size: .92rem; }
-    video { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
-    .repo .mono { aspect-ratio: 16/9; display: grid; place-items: center; font-size: 2.6rem; color: var(--cyan); background: linear-gradient(130deg, oklch(0.18 0.04 272), oklch(0.26 0.07 295)); } }
 
   /* ---------- quests ---------- */
   .quests { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.2rem; }

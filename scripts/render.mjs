@@ -161,6 +161,15 @@ const gameCard = (g) => `<article class="game hud reveal">
           </div>
         </article>`;
 
+const ytId = (u = "") => (u.match(/(?:v=|youtu\.be\/)([\w-]{11})/) || [])[1];
+const labCard = (it) => {
+  const id = ytId(it.href);
+  const title = it.title || it.label;
+  if (it.type !== "repo" && id) return gameCard({ title, meta: it.meta, text: it.text, media: { type: "clip", src: it.src, poster: it.poster, youtube: id } });
+  return gameCard({ title, meta: it.meta, text: it.text, link: { href: it.href, label: it.type === "repo" ? "View repo" : "Watch" },
+    media: it.src ? { type: "image", src: it.poster || it.src } : { type: "poster", text: it.type === "repo" ? "{ }" : esc(title), from: "#1a0b2e", to: "#6d28d9" } });
+};
+
 const sections = {
   featured: (s, i) => `${secHead(s, i)}
       ${when(s.proof, (pr) => `<ul class="proof">${pr.map((x) => `<li class="hud reveal"><strong>${x.value}</strong><span>${x.label}</span></li>`).join("")}</ul>`)}
@@ -175,12 +184,8 @@ const sections = {
       </div>
       ${when(s.more, (m) => `<h3 class="subhead reveal">${m.title}</h3>
       <div class="games games-mini">${m.games.map(gameCard).join("")}</div>`)}
-      ${when(s.lab, (lab) => `<details class="lab hud reveal" open>
-        <summary>${lab.summary}</summary>
-        <div class="lab-grid">${lab.items.map((it) => it.type === "repo"
-          ? `<a href="${esc(it.href)}"${ext(it.href)} class="repo"><span class="mono">{ }</span><span>${it.label}</span></a>`
-          : `<a href="${esc(it.href)}"${ext(it.href)}><video src="${esc(it.src)}" poster="${esc(it.poster || "")}" muted loop playsinline preload="none"></video><span>${it.label}</span></a>`).join("")}</div>
-      </details>`)}`,
+      ${when(s.lab, (lab) => `<h3 class="subhead reveal">${lab.summary}</h3>
+      <div class="games games-mini">${lab.items.map(labCard).join("")}</div>`)}`,
 
   quests: (s, i) => `${secHead(s, i)}
       <div class="quests">
