@@ -97,8 +97,7 @@ function scrollFx() {
       onEnter: () => gsap.to(h, { duration: 1.1, scrambleText: { text, chars: "01<>/#_▮▯", speed: 0.6, revealDelay: 0.2 } }) });
   });
 
-  const pipe = $(".pipeline");
-  if (pipe) {
+  $$(".pipeline").forEach((pipe) => {
     const steps = $$("li", pipe);
     ScrollTrigger.create({ trigger: pipe, start: "top 80%", end: "bottom 45%", scrub: true,
       onUpdate: (st) => {
@@ -106,7 +105,7 @@ function scrollFx() {
         steps.forEach((li, i) => li.classList.toggle("lit", st.progress >= i / (steps.length - 1) - 0.02));
       } });
     pipe.style.setProperty("--fill", 0);
-  }
+  });
   $$(".timeline").forEach((tl) => {
     tl.style.setProperty("--fill", 0);
     ScrollTrigger.create({ trigger: tl, start: "top 75%", end: "bottom 60%", scrub: true,

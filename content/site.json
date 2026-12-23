@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Vivek Choudhary · Game Engineer",
-    "description": "Vivek Choudhary, game engineer: Unity & C#, Steam, iOS & Android, AI-assisted development and build automation. Took Origins TCG from English-only to 25 languages.",
+    "title": "Vivek Choudhary · Unity Game Engineer",
+    "description": "Vivek Choudhary, Unity game engineer: C#, Steam, iOS & Android, AI-assisted development and build automation. Took Origins TCG from English-only to 25 languages.",
     "ogDescription": "Unity & C# · Steam, iOS & Android · agentic AI development & build automation.",
     "url": "https://vivekchdry.github.io/",
     "lang": "en",
@@ -40,13 +40,13 @@
     "greeting": "Hi, I'm",
     "rolePrefix": "I'm a",
     "roles": [
-      "Game Engineer.",
+      "Unity Game Engineer.",
       "gameplay programmer.",
       "UI builder.",
       "localization engineer.",
       "agentic AI engineer."
     ],
-    "lede": "A game engineer, and a gamer first. For eight years I've built gameplay, UI and complete games in Unity, from a <strong>1,400-level cooking game</strong> to <strong>real-time multiplayer platforms</strong>. Most recently I helped deliver <strong>Origins TCG</strong>, backed by a <strong>$1.16M</strong> Kickstarter, and launched it on Steam in <strong>25 languages</strong>. I work AI-native: I direct agents, review their output critically and validate every change in the build.",
+    "lede": "I build, test and ship Unity games, <strong>from first idea to store release</strong>. Eight years in, my work runs from a <strong>1,400-level cooking game</strong> to <strong>Origins TCG</strong>, a <strong>$1.16M</strong> Kickstarter game that I took from English-only to <strong>25 languages</strong>. I work AI-native: I direct agents, review their output critically and validate every change in the build.",
     "ctas": [
       {
         "label": "See Origins TCG",
@@ -59,11 +59,11 @@
       }
     ],
     "card": {
-      "title": "Game Engineer",
+      "title": "Unity Game Engineer",
       "lines": [
         "Unity · C#",
         "Steamworks · Unity IAP",
-        "25 languages shipped",
+        "1 → 25 languages integrated",
         "Agentic AI workflow"
       ],
       "back": "VC"
@@ -71,16 +71,19 @@
     "stats": [
       {
         "value": 8,
-        "label": "years shipping Unity games"
+        "label": "years making Unity games"
+      },
+      {
+        "value": "$1.16M",
+        "label": "Origins TCG Kickstarter"
       },
       {
         "value": 25,
-        "label": "languages shipped in Origins TCG"
+        "label": "languages integrated into Origins TCG, from English-only"
       },
       {
-        "value": 12,
-        "suffix": "+",
-        "label": "games and prototypes built"
+        "value": 6,
+        "label": "games released on PC or mobile"
       },
       {
         "value": 900,
@@ -97,7 +100,7 @@
     },
     {
       "icon": "🌐",
-      "title": "25 languages shipped",
+      "title": "25 languages integrated",
       "trigger": "#work .rows-2"
     },
     {
@@ -346,7 +349,7 @@
             {
               "big": true,
               "quote": "Vivek ended up owning a lot of the tricky platform work on our team. He sorted out our mobile build issues, handled our SDK integrations, built the in-game purchases for both desktop and mobile, and added the localization system that got us into 25 languages, which turned out to be a huge win for our product.",
-              "by": "Brian Goble, Founder &amp; CTO at Koin Games · my manager · 2026",
+              "by": "Brian Goble, Founder &amp; CTO at Koin Games · co-founder of Monolith Productions and HipSoft · 2026",
               "link": {
                 "label": "LinkedIn",
                 "href": "https://www.linkedin.com/in/vivek-choudhary-b84747128/details/recommendations/"
@@ -540,6 +543,64 @@
       }
     },
     {
+      "type": "pipeline",
+      "id": "beyond-code",
+      "nav": "More than code",
+      "kicker": "the full game cycle",
+      "title": "More than code",
+      "sub": "I don't only write the code. This is the path of a game, and what I do along the way:",
+      "steps": [
+        {
+          "title": "Idea",
+          "text": "what the game is"
+        },
+        {
+          "title": "Research",
+          "text": "study similar games"
+        },
+        {
+          "title": "Design doc",
+          "text": "write the GDD"
+        },
+        {
+          "title": "Build",
+          "text": "gameplay, UI, SDKs and tools"
+        },
+        {
+          "title": "Test",
+          "text": "a real build, on device or desktop",
+          "highlight": true
+        },
+        {
+          "title": "Release",
+          "text": "Steam, iOS and Android"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Research &amp; design",
+          "ticks": [
+            "Studied similar games for 5 projects: tank games for PanzerKrieg, archery for Arrow Kill, matching games for Number Cruncher Rush, casino games for Casino Pits and MPL for KrewGames",
+            "Wrote the design documents for PanzerKrieg, Number Cruncher Rush, Arrow Kill, Mr. 45 and Shoot 'em up"
+          ]
+        },
+        {
+          "title": "Test &amp; release",
+          "ticks": [
+            "I always make a real build: if the build fails, the project is broken",
+            "6 games released: Origins TCG (Steam), Mr. 45, Number Cruncher Rush, Kitchen Clout, Casino Pits and KrewGames"
+          ]
+        },
+        {
+          "title": "Hire &amp; lead",
+          "ticks": [
+            "Interviewed many candidates at StudioKrew and selected 4",
+            "Led a team of 4 and mentored interns"
+          ]
+        }
+      ]
+    },
+    {
       "type": "quests",
       "id": "side",
       "nav": "Side quests",
@@ -682,19 +743,19 @@
           "date": "Aug 2021 – Apr 2025",
           "title": "Senior Unity Game Developer",
           "org": "Logic Simplified · Dehradun",
-          "text": "Ran 3–4 live mobile games at once; the team's go-to person for Gradle, Xcode and SDK problems; worked directly with clients."
+          "text": "Ran 3–4 live mobile games at once; the team's go-to person for Gradle, Xcode and SDK problems; worked directly with clients. Took over Kitchen Clout mid-project and repaired its player saves, Firebase data and purchases."
         },
         {
           "date": "Oct 2020 – Jul 2021",
           "title": "Lead Unity Game Developer",
           "org": "StudioKrew · New Delhi",
-          "text": "Led 4 developers; built a multi-game launcher of real-time multiplayer games and a Paytm-linked coin economy."
+          "text": "Interviewed many candidates, selected 4, led a team of 4 and mentored interns; built a multi-game launcher of real-time multiplayer games and a Paytm-linked coin economy."
         },
         {
           "date": "Sep 2018 – Nov 2019",
           "title": "Unity Game Developer",
           "org": "Dotsquares · Jaipur",
-          "text": "Prototypes and hyper-casual games from scratch."
+          "text": "Prototypes and hyper-casual games from scratch, with their design documents."
         }
       ],
       "loadout": {
@@ -702,11 +763,14 @@
         "hot": [
           "Unity 6",
           "C#",
+          "Claude Code",
           "Steamworks",
-          "Unity IAP 5",
-          "Claude Code"
+          "Unity IAP 5"
         ],
         "chips": [
+          "CodeRabbit",
+          "GitHub Actions",
+          "Unity Build Automation",
           "StoreKit",
           "Google Play Billing",
           "Unity Localization",
@@ -716,9 +780,6 @@
           "Beamable C# microservices",
           "Photon PUN 2",
           "Socket.IO",
-          "GitHub Actions",
-          "Unity Build Automation",
-          "CodeRabbit",
           "Gradle",
           "Xcode",
           "Docker",
