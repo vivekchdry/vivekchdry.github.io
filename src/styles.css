@@ -235,7 +235,9 @@
   .quest { padding: 1.8rem; overflow: hidden; background: linear-gradient(160deg, color-mix(in oklch, var(--violet) 22%, transparent), var(--panel));
     border-color: color-mix(in oklch, var(--violet) 40%, transparent); --c: var(--pink);
     transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s var(--ease);
-    h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-block: .4rem .7rem; } > p { color: var(--muted); }
+    h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-block: .4rem .7rem; } > p, .body > p:not(.tag, .stack) { color: var(--muted); }
+    &.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 3fr 2fr; gap: 1.8rem; align-items: center;
+      @media (width < 1000px) { grid-template-columns: 1fr; } }
     .stack { margin-top: 1.2rem; font: .78rem var(--mono); color: var(--cyan); }
     .soon { display: inline-block; margin-top: 1rem; padding: .35rem .65rem; border: 1px dashed color-mix(in oklch, var(--muted) 60%, transparent); border-radius: 3px;
       font: .72rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }

@@ -372,6 +372,39 @@
       ]
     },
     {
+      "type": "quests",
+      "id": "now",
+      "nav": "Now",
+      "kicker": "now building",
+      "title": "Remaking my 2019 tank game",
+      "sub": "I wrote PanzerKrieg by hand in 2019. In 2026 I started it again from an empty Unity 6 project, this time directing AI agents.",
+      "items": [
+        {
+          "tag": "My own game · 2026",
+          "badge": "In development",
+          "title": "Panzer Krieg",
+          "media": {
+            "type": "poster",
+            "slot": "panzer-krieg-teaser",
+            "text": "Teaser video<br>coming soon",
+            "from": "#0b1f3a",
+            "to": "#b45309"
+          },
+          "text": "Hold your base against waves of enemy tanks: drive, collect loot weapons and place your own turrets. I decide the design, set the rules and choose what stays; AI agents write the code.",
+          "ticks": [
+            "First playable build: <strong>6 levels, 4 tanks, 4 turrets, 7 modes</strong> against bots",
+            "Three camera views, switched with one key",
+            "Bots play full matches on their own to test every level"
+          ],
+          "stack": "Unity 6 · C# · URP · Cinemachine · Input System · UI Toolkit · built with Claude Code",
+          "link": {
+            "label": "See the 2019 original",
+            "href": "#games"
+          }
+        }
+      ]
+    },
+    {
       "type": "games",
       "id": "games",
       "nav": "Games",
@@ -395,9 +428,9 @@
           }
         },
         {
-          "title": "PanzerKrieg",
+          "title": "PanzerKrieg (2019)",
           "meta": "Personal project · Photon PUN 2",
-          "text": "My own top-down online tank battler in Photon PUN 2, almost finished: tank classes, match rounds, shooting, flamethrowers, AI turrets, scoring, pause menu and the full HUD. I wrote every line of gameplay code.",
+          "text": "My own top-down online tank battler in Photon PUN 2, almost finished: tank classes, match rounds, shooting, flamethrowers, AI turrets, scoring, pause menu and the full HUD. I wrote every line of gameplay code by hand.",
           "media": {
             "type": "clip",
             "src": "assets/clips/panzerkrieg.mp4",
@@ -545,7 +578,7 @@
     {
       "type": "pipeline",
       "id": "beyond-code",
-      "nav": "More than code",
+      "nav": "Process",
       "kicker": "the full game cycle",
       "title": "More than code",
       "sub": "I don't only write the code. This is the path of a game, and what I do along the way:",
@@ -654,7 +687,7 @@
     {
       "type": "pipeline",
       "id": "ai",
-      "nav": "AI workflow",
+      "nav": "AI",
       "kicker": "how I work",
       "title": "Agentic coding, human-verified",
       "sub": "I was the first to bring AI into the Origins team's workflow: from ChatGPT with manual code checks, to Claude chat, to Claude Code with agentic coding and automated tests. Agents write much of the first draft; I own everything around it: the requirements, the plan, the rules, the testing and the merge. I treat a client's game as my own: its setbacks are mine, and so is its success. This is the loop:",
@@ -726,6 +759,12 @@
       "kicker": "journey",
       "title": "8 years, 4 studios",
       "items": [
+        {
+          "date": "Dec 2026 – now",
+          "title": "Building Panzer Krieg",
+          "org": "My own game · available for work now",
+          "text": "Remaking my 2019 tank game in Unity 6 with AI agents: wave defence, 7 modes and a first playable build."
+        },
         {
           "date": "Jul 2025 – Dec 2026",
           "title": "Game Engineer",

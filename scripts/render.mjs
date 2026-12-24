@@ -145,6 +145,7 @@ function tile(t) {
 
 function media(g) {
   const m = g.media || {};
+  if (m.type === "clip" && !m.youtube) return `<div class="thumb"><video src="${esc(m.src)}" poster="${esc(m.poster || "")}" aria-label="${esc(m.alt || strip(g.title))}" muted loop playsinline preload="none"></video></div>`;
   if (m.type === "clip") return `<button class="thumb yt clip" data-yt="${esc(m.youtube)}" aria-label="Play the full ${esc(strip(g.title))} video"><video src="${esc(m.src)}" poster="${esc(m.poster || "")}" muted loop playsinline preload="none"></video><span class="play"></span></button>`;
   if (m.type === "youtube") return `<button class="thumb yt" data-yt="${esc(m.youtube)}" aria-label="Play the ${esc(strip(g.title))} video"><img src="${esc(m.cover || ytThumb(m.youtube))}" alt="" loading="lazy"><span class="play"></span></button>`;
   if (m.type === "image") return `<div class="thumb"><img src="${esc(m.src)}" alt="${esc(m.alt || "")}" loading="lazy"${m.width ? ` width="${+m.width}" height="${+m.height}"` : ""}></div>`;
@@ -189,13 +190,15 @@ const sections = {
 
   quests: (s, i) => `${secHead(s, i)}
       <div class="quests">
-        ${s.items.map((q) => `<article class="quest hud reveal" data-tilt>
+        ${s.items.map((q) => `<article class="quest hud reveal${q.media ? " wide" : ""}"${q.media ? "" : " data-tilt"}>
+          ${q.media ? `${media(q)}
+          <div class="body">` : ""}
           ${when(q.tag, (x) => `<p class="tag">${x}${when(q.badge, (b) => ` <span class="badge">${b}</span>`)}</p>`)}
           <h3>${q.title}</h3>
           ${when(q.text, (x) => `<p>${x}</p>`)}
           ${ticks(q.ticks)}
           ${when(q.stack, (x) => `<p class="stack">${x}</p>`)}
-          ${link(q.link)}${when(q.soon, (x) => `<span class="soon">${x}</span>`)}
+          ${link(q.link)}${when(q.soon, (x) => `<span class="soon">${x}</span>`)}${q.media ? "</div>" : ""}
         </article>`).join("\n        ")}
       </div>`,
 

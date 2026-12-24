@@ -222,7 +222,7 @@ function media() {
 /* ---------- looping clips play only while visible ---------- */
 function clips() {
   const vids = $$("video");
-  if (reduceMotion) return;
+  if (reduceMotion) { vids.forEach((v) => { if (!v.closest("button")) v.controls = true; }); return; }
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause();
   }, { threshold: 0.25 });
