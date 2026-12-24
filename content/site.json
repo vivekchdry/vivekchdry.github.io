@@ -380,9 +380,9 @@
       "sub": "I wrote PanzerKrieg by hand in 2019. In 2026 I started it again from an empty Unity 6 project, this time directing AI agents.",
       "items": [
         {
-          "tag": "My own game · 2026",
+          "tag": "My own game",
           "badge": "In development",
-          "title": "Panzer Krieg",
+          "title": "Panzer Krieg: 2026 remake",
           "media": {
             "type": "poster",
             "slot": "panzer-krieg-teaser",
@@ -428,7 +428,7 @@
           }
         },
         {
-          "title": "PanzerKrieg (2019)",
+          "title": "PanzerKrieg: 2019 original",
           "meta": "Personal project · Photon PUN 2",
           "text": "My own top-down online tank battler in Photon PUN 2, almost finished: tank classes, match rounds, shooting, flamethrowers, AI turrets, scoring, pause menu and the full HUD. I wrote every line of gameplay code by hand.",
           "media": {
