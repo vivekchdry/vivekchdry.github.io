@@ -384,15 +384,16 @@
           "badge": "In development",
           "title": "Panzer Krieg: 2026 remake",
           "media": {
-            "type": "poster",
+            "type": "clip",
             "slot": "panzer-krieg-teaser",
-            "text": "Teaser video<br>coming soon",
-            "from": "#0b1f3a",
-            "to": "#b45309"
+            "src": "assets/clips/panzerkrieg-2026.mp4",
+            "poster": "assets/clips/panzerkrieg-2026.jpg",
+            "alt": "Panzer Krieg teaser clip: the 2019 game next to the 2026 remake",
+            "youtube": "nNpmqd5-DVM"
           },
           "text": "Hold your base against waves of enemy tanks: drive, collect loot weapons and place your own turrets. I decide the design, set the rules and choose what stays; AI agents write the code.",
           "ticks": [
-            "First playable build: <strong>6 levels, 4 tanks, 4 turrets, 7 modes</strong> against bots",
+            "Playable build: <strong>6 levels, 8 tanks, 9 turrets, 7 modes</strong> against bots",
             "Three camera views, switched with one key",
             "Bots play full matches on their own to test every level"
           ],
@@ -629,6 +630,12 @@
           "ticks": [
             "Interviewed many candidates at StudioKrew and selected 4",
             "Led a team of 4 and mentored interns"
+          ]
+        },
+        {
+          "title": "Game presentation",
+          "ticks": [
+            "Directed the Panzer Krieg teaser, from concept and shot order to feedback, using AI-assisted video, voice and music tools"
           ]
         }
       ]
