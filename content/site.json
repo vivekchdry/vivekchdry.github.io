@@ -398,10 +398,16 @@
             "Bots play full matches on their own to test every level"
           ],
           "stack": "Unity 6 · C# · URP · Cinemachine · Input System · UI Toolkit · built with Claude Code",
-          "link": {
-            "label": "See the 2019 original",
-            "href": "#games"
-          }
+          "link": [
+            {
+              "label": "Visit the game page",
+              "href": "https://vivekchdry.github.io/panzerkrieg/"
+            },
+            {
+              "label": "See the 2019 original",
+              "href": "#games"
+            }
+          ]
         }
       ]
     },

@@ -198,7 +198,7 @@ const sections = {
           ${when(q.text, (x) => `<p>${x}</p>`)}
           ${ticks(q.ticks)}
           ${when(q.stack, (x) => `<p class="stack">${x}</p>`)}
-          ${link(q.link)}${when(q.soon, (x) => `<span class="soon">${x}</span>`)}${q.media ? "</div>" : ""}
+          ${[].concat(q.link || []).map((l) => link(l)).join(" ")}${when(q.soon, (x) => `<span class="soon">${x}</span>`)}${q.media ? "</div>" : ""}
         </article>`).join("\n        ")}
       </div>`,
 
